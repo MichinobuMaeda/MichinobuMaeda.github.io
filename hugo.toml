@@ -10,13 +10,13 @@ enableRobotsTXT = false
   year = "2026"
 
 disableKinds = ["sitemap"]
+ignoreLogs = ["warning-module-mounts-excludefiles", "warning-module-mounts-includefiles", "deprecated"]
 
 [outputs]
   home = ["HTML"]
   section = ["HTML"]
   taxonomy = ["HTML"]
   term = ["HTML"]
-ignoreLogs = ["warning-module-mounts-excludefiles", "warning-module-mounts-includefiles", "deprecated"]
 
 [markup]
   [markup.goldmark]
@@ -46,7 +46,7 @@ ignoreLogs = ["warning-module-mounts-excludefiles", "warning-module-mounts-inclu
 [[module.mounts]]
   source = "docs"
   target = "content"
-  excludeFiles = ["**/*.html", "**/*.htm"]
+  files = ["! *.html", "! *.htm", "! **/*.html", "! **/*.htm", "**"]
 
 [[module.mounts]]
   source = "static"
@@ -55,4 +55,4 @@ ignoreLogs = ["warning-module-mounts-excludefiles", "warning-module-mounts-inclu
 [[module.mounts]]
   source = "docs"
   target = "static"
-  excludeFiles = ["**/*.md"]
+  files = ["! **/*.md", "**"]
