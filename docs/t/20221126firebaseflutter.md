@@ -7,8 +7,8 @@ tags = ["firebase", "flutter", "github"]
 
 [コンピュータ・ユニオン関西IT支部](https://cu-kansai-it.org/) IT技術者・クリエイターカフェ 2022年11月 資料
 
-このページの URL は <https://pages.michinobu.jp/t/20221126firebaseflutter.html> です。
-[GitHub Pages で作成](https://pages.michinobu.jp/t/githubpagesminimal.html)しました。
+このページの URL は <https://michinobumaeda.github.io/t/20221126firebaseflutter.html> です。
+[GitHub Pages で作成](https://michinobumaeda.github.io/t/githubpagesminimal.html)しました。
 
 サンプルコード
 <https://github.com/MichinobuMaeda/cuflutter20221126>
@@ -66,7 +66,7 @@ Flutter は一つのコードから以下の OS向けの実行モジュールを
 - Mac OS
 - Linux
 
-サンプル: <https://pages.michinobu.jp/honkipass/>
+サンプル: <https://michinobumaeda.github.io/honkipass/>
 
 SPA ( Single-Page Application ) は Gmail や Google Maps のようにほとんどの機能を JavaScript で実装し、HTMLのページの遷移は無しで動作する Web アプリケーションです。
 [サンプルコードの HTML](https://github.com/MichinobuMaeda/cuflutter20221126/blob/main/web/index.html)

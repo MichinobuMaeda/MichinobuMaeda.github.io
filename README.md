@@ -1,6 +1,6 @@
 # My site
 
-URL: <https://pages.michinobu.jp>
+URL: <https://michinobumaeda.github.io>
 
 ## Development
 

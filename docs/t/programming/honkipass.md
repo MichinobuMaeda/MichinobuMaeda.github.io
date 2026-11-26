@@ -5,7 +5,7 @@ categories = ["tech"]
 tags = []
 +++
 
-追記: 2021-05-23 最新版はこちら https://pages.michinobu.jp/t/20210522honkipass.html
+追記: 2021-05-23 最新版はこちら https://michinobumaeda.github.io/t/20210522honkipass.html
 
 ランダムにパスワードを生成するツールです。 JavaScript のお勉強を兼ねて作成しました。
 

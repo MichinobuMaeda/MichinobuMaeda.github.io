@@ -5,7 +5,7 @@ categories = ["tech"]
 tags = ["JavaScript", "security", "password"]
 +++
 
-追記: 2021-05-23 最新版はこちら <https://pages.michinobu.jp/t/20210522honkipass.html>
+追記: 2021-05-23 最新版はこちら <https://michinobumaeda.github.io/t/20210522honkipass.html>
 
 
 13年ぶりのリニューアルです。スマホでの使い勝手を改善しました。
