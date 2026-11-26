@@ -6,7 +6,7 @@ URL: <https://michinobumaeda.github.io>
 
 ### Prerequisites
 
-- hugo >= v0.161
+- hugo >= v0.169
 
 ### Build and test locally
 
